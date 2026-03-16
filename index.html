@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="Css/bootstrap.min.css">
+    <link rel="stylesheet" href="Css/main.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg ">
+  <div class="container d-flex align-content-end">
+    <a class="navbar-brand" href="#">
+        <div class="d-flex ps-5">
+            <div class="navIcon d-flex justify-content-center align-items-center" >
+                <i class="fa-solid fa-utensils" style="color: rgb(255, 255, 255);"></i>
+            </div>
+            <div class="">
+              <h1 class="h5 ps-3 mb-0" style="font-weight:700 ;">What's For Dinner</h1>
+              <p class="ps-3 navp">Your daily meal inspiration</p>
+            </div>
+        </div>
+    </a>
+
+    <div class="collapse navbar-collapse d-flex justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item ">
+          <a class="nav-link active" aria-current="page" href="#"><i class="fa-solid fa-bookmark" style="color: #4A5565;"></i></a>
+        </li>
+        
+        <li class="nav-item ">
+          <a class="nav-link " aria-current="page" href="#"><i class="fa-solid fa-clock-rotate-left" style="color:#4A5565;"></i></a>
+        </li>
+
+        <li class="nav-item ">
+          <a class="nav-link " aria-current="page" href="#"><i class="fa-solid fa-gear" style="color:#4A5565;"></i></a>
+        </li>
+
+        <li class="nav-item ">
+          <a class="nav-link " aria-current="page" href="#"><div class="navpic pt-2"></div></a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="mainStyle">
+
+<div class="d-flex container cardstyle ">
+  <div class="leftStyle" id="leftpart">
+    <img src="image/istockphoto-1078654678-1024x1024.jpg" alt="" class="image">
+    <div class="reviewBox d-flex align-items-center justify-content-center">
+      <i class="fa-solid fa-star fa-sm" style="color: rgb(255, 212, 59);"></i>
+      <span class="ps-2">4.9</span>
+      <p class="pt-3 ps-2">(512 reviews)</p> 
+    </div>
+
+    <div class="reviewBox2 gap-5 d-flex align-items-center justify-content-center">
+      <div class=" text-center ">
+        <i class="fa-solid fa-clock fa-xl" style="color: #FF6900;"></i> <br>
+        <span class="ps-2">Prep time</span> <br>
+        <span class="ps-2">30 mins</span>
+      </div>
+
+      <div class=" text-center ">
+        <i class="fa-solid fa-fire-burner fa-xl"  style="color: #ff0000;"></i> <br>
+        <span class="ps-2">Prep time</span> <br>
+        <span class="ps-2">30 mins</span>
+      </div>
+
+      <div class=" text-center ">
+        <i class="fa-solid fa-users fa-xl" style="color: #2B7FFF;"></i> <br>
+        <span class="ps-2">Prep time</span> <br>
+        <span class="ps-2">30 mins</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="rightStyle">
+    <div class="p-4">
+      <div class="d-flex gap-3">
+        <div class="headSpan1 text-center">
+          <span>Intermediate</span>
+        </div>
+        <div class="headSpan2 text-center">
+          <span>Italian</span>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between">
+        <div id="mealHead">
+        </div>
+
+        <div class="d-flex gap-3 pt-2">
+
+          <div class="rightIcon d-flex justify-content-center align-items-center">
+            <i class="fa-solid fa-bookmark fa-lg" style="color: #F54900;"></i>
+          </div>
+
+          <div class="rightIcon d-flex justify-content-center align-items-center">
+            <i class="fa-solid fa-share-nodes fa-lg" style="color:  #F54900;"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="warning d-flex p-3">
+        <div>
+          <i class="fa-solid fa-triangle-exclamation fa-lg pt-1  pe-3 " style="color:#FB2C36;"></i>
+        </div>
+
+        <div class="ps-2 ">
+        <p class="mt-0 mb-0 warningP1">Extended Preparation Time</p> 
+        <p class="mt-0 mb-0  warningP2">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+        </div>
+    </div>
+
+    <div>
+      <ul class="nav nav-underline mb-3" id="pills-tab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="pills-Ingredients-tab" data-bs-toggle="pill" data-bs-target="#pills-Ingredients" type="button" role="tab" aria-controls="pills-Ingredients" aria-selected="true">Ingredients</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-Instructions-tab" data-bs-toggle="pill" data-bs-target="#pills-Instructions" type="button" role="tab" aria-controls="pills-Instructions" aria-selected="false">Instructions</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-Nutrition-tab" data-bs-toggle="pill" data-bs-target="#pills-Nutrition" type="button" role="tab" aria-controls="pills-Nutrition" aria-selected="false">Nutrition</button>
+  </li>
+
+    <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-Chefstips-tab" data-bs-toggle="pill" data-bs-target="#pills-Chefstips" type="button" role="tab" aria-controls="pills-Chefstips" aria-selected="false">Chef's Tips</button>
+  </li>
+</ul>
+
+<div class="tab-content" id="pills-tabContent">
+  <div class="tab-pane fade show active Ingredients" id="pills-Ingredients" role="tabpanel" aria-labelledby="pills-Ingredients-tab" tabindex="0">
+    
+  </div>
+
+
+  <div class="tab-pane fade" id="pills-Instructions" role="tabpanel" aria-labelledby="pills-Instructions-tab" tabindex="0">
+
+
+    
+
+  </div>
+
+
+  <div class="tab-pane fade" id="pills-Nutrition" role="tabpanel" aria-labelledby="pills-Nutrition-tab" tabindex="0">
+
+  </div>
+
+  <div class="tab-pane fade" id="pills-Chefstips" role="tabpanel" aria-labelledby="pills-Chefstips-tab" tabindex="0">
+
+  </div>
+
+
+  </div>
+</div>
+
+<hr>
+
+<div class="AnotherMeal" id="AnotherMeal">
+  <button class="pt-3" >
+    <p><i class="fa-solid fa-arrow-rotate-left pe-2" style="color: rgb(255, 255, 255);"></i>Try Another Recipe</p>
+  </button>
+</div>
+
+    </div>
+  </div>
+</div>
+
+</main>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>
